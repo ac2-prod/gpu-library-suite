@@ -6,6 +6,8 @@ GPUライブラリを自分のアプリケーションへ取り入れるため�
 
 NVIDIA C/C++・NVIDIA Fortran・AMD C/C++・AMD Fortranを収録しています。各`examples/`は入力生成からライブラリ呼び出し、結果確認までを読める教材です。性能を測りたい場合には、別の`benchmarks/`を使います。
 
+各例の解説は[HAIRDESC GPUプログラミング教材](https://hairdesc.jp/gpumaterial/)にあります。このリポジトリのコードは公開されています。教材の閲覧にはHAIRDESCの利用登録とログインが必要です。初めての方は、HPCI-IDを取得してからお申し込みください。[HAIRDESCの利用登録案内](https://hairdesc.jp/portalsite_registration/)
+
 <a id="start-here"></a>
 
 ## 使いたい実装を選ぶ

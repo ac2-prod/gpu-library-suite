@@ -27,3 +27,6 @@ __pycache__/
 # Separately distributed ROCm 10.1 teaching editions (not repository artifacts).
 /HAIRDESC_AMD_GPU_Library_C_20261027.pptx
 /HAIRDESC_AMD_GPU_Library_F_20261027.pptx
+/HAIRDESC_AMD_GPU_Library_[CF]_20261027.pdf
+/HAIRDESC_AMD_GPU_Library_[CF]_20261027_EN.pptx
+/HAIRDESC_AMD_GPU_Library_[CF]_20261027_EN.pdf

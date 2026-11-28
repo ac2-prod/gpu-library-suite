@@ -6,6 +6,8 @@ Learn how to use GPU libraries in your application by comparing CPU, direct GPU-
 
 The repository includes NVIDIA C/C++, NVIDIA Fortran, AMD C/C++, and AMD Fortran. Start with `examples/`: small programs showing input preparation, library calls, and result checking. Use the separate `benchmarks/` when you need controlled performance measurements.
 
+The [HAIRDESC GPU Programming Material](https://hairdesc.jp/gpumaterial/) walks through these examples. The code in this repository is public. To view the slides, register with HAIRDESC and log in. New users need an HPCI-ID before registering. [HAIRDESC registration instructions](https://hairdesc.jp/portalsite_registration/)
+
 <a id="start-here"></a>
 
 ## Choose your implementation
